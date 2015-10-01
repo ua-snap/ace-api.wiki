@@ -1,1 +1,1 @@
-This repository was created in conjunction with the [ACE Mobile Application](https://github.com/ua-snap/ace-cordova-app) project.  Please see the [wiki](https://github.com.ua-snap/ace-cordova-app/wiki) of that project for all documentation and information.
+This repository was created in conjunction with the [ACE Mobile Application](https://github.com/ua-snap/ace-cordova-app) project.  Please see the [wiki](https://github.com/ua-snap/ace-cordova-app/wiki) of that project for all documentation and information.
